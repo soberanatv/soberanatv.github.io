@@ -19,7 +19,7 @@ As políticas públicas de acesso à alimentação, que ainda hoje são insufici
 > *“[…]As populações locais, como os darfurianos no Sudão ocidental, não erguem barreiras indevassáveis entre subnutrição e fome, pobreza e carestia, nem compreendem o cálculo moral dos países ricos que se apressam em socorrer fomes certificadas, mas ignoram friamente a subnutrição crônica responsável pela metade da mortalidade infantil no planeta. Elas têm direito de desconfiar de uma semântica da fome que frequentemente torna invisível a pobreza rural “comum”. - Mike Davis, em Holocaustos Coloniais.*
 >
 
-As melhoras nos últimos anos foram nítidas: o Brasil reconquistou, pela segunda vez, sua saída do Mapa da Fome da ONU, tendo agora um em cada quatro lares (em vez de seis em cada dez) em situação de insegurança alimentar. Porém, um em cada quatro ainda significam quase sessenta milhões de brasileiros sem a certeza de uma boa alimentação em todas as refeições de cada dia. A decisão de não chamar isso de “fome” pode ter serventia aos poderosos mas, para o povo, a aflição de dormir de barriga vazia e de ver suas crianças se desenvolvendo aquém do desejado causa muita (e merecida) revolta. Um prato composto apenas de arroz e feijão, ou de farinha com água, ou um cuscuz sem recheio são algumas das opções de cardápio que a população brasileira, que trabalha em jornadas extenuantes, acaba conseguindo comprar na última semana do mês — semana esta que coincide com a semana de natal, em uma conjuntura de recentes e progressivos desmontes dos direitos trabalhistas, que deixam parte significativa da população sem acesso sequer a um décimo terceiro salário.
+As melhoras nos últimos anos foram nítidas: o Brasil reconquistou, pela segunda vez, sua saída do Mapa da Fome da ONU[^mapa], tendo agora um em cada quatro lares (em vez de seis em cada dez) em situação de insegurança alimentar. Porém, um em cada quatro ainda significam quase sessenta milhões de brasileiros sem a certeza de uma boa alimentação em todas as refeições de cada dia. A decisão de não chamar isso de “fome” pode ter serventia aos poderosos mas, para o povo, a aflição de dormir de barriga vazia e de ver suas crianças se desenvolvendo aquém do desejado causa muita (e merecida) revolta. Um prato composto apenas de arroz e feijão, ou de farinha com água, ou um cuscuz sem recheio são algumas das opções de cardápio que a população brasileira, que trabalha em jornadas extenuantes, acaba conseguindo comprar na última semana do mês — semana esta que coincide com a semana de natal, em uma conjuntura de recentes e progressivos desmontes dos direitos trabalhistas, que deixam parte significativa da população sem acesso sequer a um décimo terceiro salário.
 
 <figure class="flow">
 <picture>
@@ -68,4 +68,10 @@ Somente uma ruptura radical com esse ciclo de degeneração ideológica e concil
 
 Neste fim de ano, contribua com o MLB, ajude a construir um Natal Sem Fome para o máximo de pessoas, que conquiste as condições de chamar mais e mais trabalhadores para a luta.
 
-# Um feliz natal sem fome a todos!
+#### Um feliz Natal sem fome a todos!
+
+
+### Referências:
+
+[^mapa]: <https://www.nexojornal.com.br/grafico/2025/08/21/mapa-da-fome-onu-lista-interativo>
+
