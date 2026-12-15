@@ -25,7 +25,7 @@ As melhoras nos últimos anos foram nítidas: o Brasil reconquistou, pela segund
 <picture>
   <img src="./image.png" alt="">
 </picture>
-<figcaption>Mapa da Fome da ONU</figcaption>
+<figcaption><a href="https://www.nexojornal.com.br/grafico/2025/08/21/mapa-da-fome-onu-lista-interativo" target="_blank">Fonte: Nexo Jornal</a></figcaption>
 </figure>
 
 O Mapa da Fome da ONU é uma fotografia da exploração capitalista do mundo. Os países com os piores índices são, ao mesmo tempo, os países com climas mais favoráveis ao cultivo sem uso de insumos externos, os países tropicais. São países biodiversos, com populações jovens e aptas ao trabalho e, ao mesmo tempo, são os mais afligidos pela falta de alimentos. É curioso imaginar que o Brasil, por tanto tempo e por duas vezes, também tenha figurado entre os mais famintos. Mas, mesmo hoje, o mapa não fala sobre erradicação da fome: fala sobre termos menos de 2,5% da população em situação de subnutrição. Mesmo nos países mais ricos, há uma porcentagem de população subnutrida (comumente imigrantes, destes mesmos países coloridos do mapa) mas que, dentro da porcentagem “aceitável” de 2,5%, não alarmam a comunidade internacional.
@@ -49,7 +49,7 @@ Tanto nos setores mais pobres da população dos países do centro do capitalism
 O MLB (Movimento de Luta dos bairros, vilas e favelas) é um movimento parceiro de nossa organização que já celebra 27 anos de atuação pelo Brasil e décadas de lutas na campanha Natal Sem Fome. São milhares de famílias que conquistam a moradia e o alimento por meio da luta e dos esforços de campanha. Não se trata de uma ONG oferecendo políticas assistencialistas, mas de um movimento que oferece a autonomia e a luta como ferramentas de enfrentamento à acumulação e às condições precárias de vida do povo trabalhador brasileiro.
 
 <figure class="flow">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/P9_nYTbSlLQ?si=QINakmnP9hBzxbsW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="800" height="450" src="https://www.youtube.com/embed/P9_nYTbSlLQ?si=QINakmnP9hBzxbsW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 <figcaption>NATAL SEM FOME: Essa historia vai te inspirar</figcaption>
 </figure>
 
@@ -73,5 +73,5 @@ Neste fim de ano, contribua com o MLB, ajude a construir um Natal Sem Fome para 
 
 ### Referências:
 
-[^mapa]: <https://www.nexojornal.com.br/grafico/2025/08/21/mapa-da-fome-onu-lista-interativo>
+[^mapa]: O que é o Mapa da Fome e por que o Brasil está fora dele: <https://www.nexojornal.com.br/grafico/2025/08/21/mapa-da-fome-onu-lista-interativo>
 
